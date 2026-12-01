@@ -1,4 +1,4 @@
-from shopping import checkReturn
+from shoping import checkReturn
 
 def test_before():
     assert checkReturn(5) == "product is eligible to return"
